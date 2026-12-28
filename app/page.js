@@ -22,9 +22,10 @@ export default function Home() {
         <div className="font-display text-2xl font-bold tracking-tighter pointer-events-auto">
           AK<span className="text-[#DFFF00]">.</span>
         </div>
-        <nav className="font-mono text-xs tracking-widest uppercase flex gap-8 pointer-events-auto mt-2">
+        <nav className="font-mono text-xs tracking-widest uppercase flex gap-4 md:gap-8 pointer-events-auto mt-2">
           <a href="#work" className="hover:text-[#00F0FF] transition-colors">Work</a>
           <a href="#pov" className="hover:text-[#00F0FF] transition-colors">Thinking</a>
+          <a href="/blog" className="hover:text-[#00F0FF] transition-colors">Blog</a>
           <a href="#contact" className="hover:text-[#00F0FF] transition-colors">Contact</a>
         </nav>
       </header>

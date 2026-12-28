@@ -13,6 +13,7 @@ const mono = JetBrains_Mono({
 });
 
 export const metadata = {
+  metadataBase: new URL("https://www.abdulkaium.com"),
   title: "Abdul Kaium | GTM Strategist",
   description: "Portfolio of Abdul Kaium, GTM Strategist",
 };
