@@ -46,8 +46,7 @@ export default function Footer() {
         </div>
         
         <div className="flex flex-col justify-end items-start md:items-end font-mono text-xs text-[#444] tracking-widest uppercase space-y-4">
-           <a href="#" className="hover:text-[#00F0FF] transition-colors pb-1 border-b border-transparent hover:border-[#00F0FF]">LINKEDIN ↗</a>
-           <a href="#" className="hover:text-[#00F0FF] transition-colors pb-1 border-b border-transparent hover:border-[#00F0FF]">TWITTER ↗</a>
+           <a href="https://linkedin.com/in/akarnab" target="_blank" rel="noreferrer" className="hover:text-[#00F0FF] transition-colors pb-1 border-b border-transparent hover:border-[#00F0FF]">LINKEDIN ↗</a>
            <p className="pt-8 text-[#333]">© 2026 // ABDUL KAIUM</p>
         </div>
       </div>
